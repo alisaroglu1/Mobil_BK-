@@ -68,3 +68,9 @@ lib/
 - [ ] Karanlık mod desteği
 - [ ] CSV dışa aktarma
 - [ ] Hedef BKİ belirleme ekranı
+
+- [ ] <img width="466" height="1012" alt="Ekran görüntüsü 2026-03-24 090934" src="https://github.com/user-attachments/assets/8acb46f9-396d-4aef-a2bf-8351ea739c63" />
+<img width="429" height="1007" alt="Ekran görüntüsü 2026-03-24 090953" src="https://github.com/user-attachments/assets/c3f7410d-f1e4-437f-b912-48d652145cd7" />
+<img width="442" height="1010" alt="Ekran görüntüsü 2026-03-24 091014" src="https://github.com/user-attachments/assets/b876e369-ea79-4dd9-9ff9-5a7683811d8c" />
+
+
